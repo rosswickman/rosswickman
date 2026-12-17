@@ -64,11 +64,11 @@ Governance shouldn't be a barrier to innovation — it should be the foundation 
 ### 📝 Latest writing
 
 <!-- BLOG-POST-LIST:START -->
-- [Small Launch](https://www.rosswickman.com/ventures/small-launch/) <sub>Oct 2026</sub>
+- [BusyBulb](https://www.rosswickman.com/ventures/busybulb/) <sub>Dec 2026</sub>
+- [Small Launch](https://www.rosswickman.com/ventures/small-launch/) <sub>Dec 2026</sub>
+- [Wickman Family Dashboard](https://www.rosswickman.com/ventures/wickman-family-dashboard/) <sub>Dec 2026</sub>
+- [Timechest](https://www.rosswickman.com/ventures/timechest/) <sub>Dec 2026</sub>
 - [Tools](https://www.rosswickman.com/tools/) <sub>Oct 2026</sub>
-- [The Strangest Secret Revisited](https://www.rosswickman.com/videos/the-strangest-secret-revisited/) <sub>Oct 2026</sub>
-- [The Strangest Secret](https://www.rosswickman.com/videos/the-strangest-secret/) <sub>Oct 2026</sub>
-- [AWS CLI](https://www.rosswickman.com/videos/aws-cli/) <sub>Oct 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 ### 📊 Activity
